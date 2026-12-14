@@ -1325,7 +1325,7 @@ if ( ! class_exists( 'Airplane_Mode_Core' ) ) {
 			rewind( $generate_image );
 
 			// Finish up.
-			imagedestroy( $color_image );
+			unset( $color_image );
 
 			// Set the data up.
 			$set_image_data = 'data:image/png;base64,' . base64_encode( stream_get_contents( $generate_image ) );
